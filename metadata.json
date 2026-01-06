@@ -1,0 +1,15 @@
+{
+  "title": "Encrypt2",
+  "desc": "Custom text encryptor/decryptor",
+
+  "status": "archived",
+  "version": "v1",
+
+  "date": "7/23/2024",
+
+  "tags": [
+    "javascript",
+    "p5.js",
+    "tool"
+  ]
+}
